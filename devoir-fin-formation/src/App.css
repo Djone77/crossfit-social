@@ -1,0 +1,44 @@
+/* Navbar */
+.navbar {
+  background-color: var(--color-dark) !important;
+}
+
+.navbar-brand, .nav-link {
+  color: var(--color-white) !important;
+}
+
+.nav-link:hover {
+  color: var(--color-primary) !important;
+}
+
+/* Boutons */
+.btn-danger {
+  background-color: var(--color-primary);
+  border: none;
+}
+
+.btn-danger:hover {
+  background-color: var(--color-primary-dark);
+}
+
+/* Cartes (posts) */
+.card {
+  background-color: var(--color-white);
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Profil utilisateur */
+.profile-card {
+  text-align: center;
+  padding: 20px;
+  background-color: var(--color-white);
+}
+
+.profile-card img {
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border: 3px solid var(--color-primary);
+}

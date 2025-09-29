@@ -1,0 +1,22 @@
+:root {
+  --color-primary: #e63946;   /* Rouge vif */
+  --color-primary-dark: #c92c3c;
+  --color-dark: #1d1d1d;      /* Noir profond */
+  --color-light: #f1f1f1;     /* Gris clair */
+  --color-white: #ffffff;     /* Blanc */
+  --color-accent: #457b9d;    /* Bleu acier */
+}
+
+/* Reset et styles globaux */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: var(--color-light);
+  color: var(--color-dark);
+  line-height: 1.6;
+}
